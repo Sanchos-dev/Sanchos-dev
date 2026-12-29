@@ -1,13 +1,13 @@
 {
- "key": "f5f2df60",
+ "key": "3b6cccc8",
  "stars": 11,
- "contributions": 268,
+ "contributions": 273,
  "repos": 11,
  "followers": 0,
  "languages": [
   [
    "Python",
-   158554
+   175524
   ],
   [
    "JavaScript",
@@ -16,6 +16,10 @@
   [
    "Lua",
    14176
+  ],
+  [
+   "HTML",
+   1424
   ]
  ],
  "days": [
@@ -105,7 +109,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 7,
     "day": 29,
     "today": true
    },
@@ -199,16 +203,16 @@
    "text": "Samsung galaxy watch active 2 installer bypass, to install custom web apps on watch without root and certs",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Python",
    "topics": []
   },
   {
    "name": "hlma",
    "url": "https://github.com/Sanchos-dev/hlma",
-   "text": "hypervisor for hemelabbing",
+   "text": "hypervisor for homelabbing",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Python",
    "topics": []
   },
   {
